@@ -1,0 +1,8 @@
+{
+  "allowed_domains": ["example.com"],
+  "required_terms": ["example.com"],
+  "forbidden_terms": ["guaranteed returns", "risk-free profit"],
+  "required_patterns": {"invite_code": "INVITE-[A-Z0-9]{6}"},
+  "forbidden_patterns": {"retired_code": "OLD-[0-9]+"},
+  "warn_terms": ["limited time", "act now"]
+}
